@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Aiaru Zhassekenova</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">Aiaru Zhassekenova</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="cv.html">CV</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card">
+      <h1>Course Projects</h1>
+      <p>Below are two examples of my data analysis work completed during GEN1203 Business Computer and AI Applications.</p>
+
+      <!-- Project 1 -->
+      <div class="project-item">
+        <h2>Classwork 3.1: Asking Questions of a Whole Table</h2>
+        <img src="images/project1.png" alt="Screenshot of Classwork 3.1 Excel table and formulas" class="project-img">
+        <p>
+          In this assignment, I wanted to analyze the 24 orders in our dataset to find order counts, total revenue, average order values by category, and identify high-value orders. I used Excel conditional and logical functions such as <code>COUNTIF</code>, <code>SUMIF</code>, <code>AVERAGEIF</code>, and <code>IF</code> to categorize the data and cross-checked the category sums using <code>SUM</code>. As a result, I found that coffee brought in the highest revenue at 607,100 (with an average order value of 60,710), 7 orders were flagged as "Large" (over 50,000), and the combined category revenues matched the overall total of 1,033,050.
+        </p>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-item">
+        <h2>Classwork 3.2: Asking an AI for a Formula</h2>
+        <img src="images/project2.png" alt="Screenshot of Classwork 3.2 Excel AI formula verification" class="project-img">
+        <p>
+          In this assignment, I aimed to find out how effectively an AI assistant could generate accurate Excel formulas for single- and multi-condition questions, as well as how prompt clarity affects the results. I wrote detailed prompts describing the sheet structure to get <code>COUNTIF</code> and <code>SUMIFS</code> formulas, tested an intentionally vague prompt for comparison, and verified all outputs by manually checking the data ranges and counting the rows myself. I found that clear prompts produced accurate formulas—showing 7 orders over 40,000 and 304,200 in revenue for 1000g coffee orders—whereas the vague prompt led to an incorrect formula with wrong cell references.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Aiaru Zhassekenova</p>
+  </footer>
+
+</body>
+</html>
